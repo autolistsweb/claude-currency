@@ -1,0 +1,20 @@
+# IG MetaTrader Demo Account Details
+Saved on: 2026-12-20
+
+## Account 1 (Spread Betting - MT4 / MT5)
+- Server: IG-DEMO
+- Name: faztab
+- Account Type: demobetting-gbp (1:200)
+- Deposit: 100,000 GBP
+- Login / Account ID: 859246
+- Master Password: 3frzvnc
+- Investor Password (Read-Only): ok3fuqz
+
+## Account 2 (UK CFD GBP - MT5 / MT4)
+- Server: IG-DEMO
+- Name: tab Faz
+- Account Type: UK CFD GBP (1:200)
+- Deposit: 3,000 GBP
+- Login / Account ID: 26826
+- Master Password: DnYqK*B7
+- Investor Password (Read-Only): -8AzXaUd
